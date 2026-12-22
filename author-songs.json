@@ -1,0 +1,815 @@
+{
+  "songs": [
+    {
+      "source": "Slipknot — Snuff.json",
+      "song": {
+        "name": "Slipknot — Snuff",
+        "bpm": 130,
+        "meter": "4/4",
+        "loop": false,
+        "parts": [
+          {
+            "name": "intro",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ]
+            ],
+            "lyrics": [
+              []
+            ]
+          },
+          {
+            "name": "verse",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "Bury all your"
+                },
+                {
+                  "bar": 1,
+                  "text": "secrets in my"
+                },
+                {
+                  "bar": 2,
+                  "text": "Skin"
+                },
+                {
+                  "bar": 4,
+                  "text": "Come away with"
+                },
+                {
+                  "bar": 5,
+                  "text": "Innocence, and"
+                },
+                {
+                  "bar": 6,
+                  "text": "leave me with my sins"
+                },
+                {
+                  "bar": 8,
+                  "text": "The air around me"
+                },
+                {
+                  "bar": 9,
+                  "text": "still feels like a"
+                },
+                {
+                  "bar": 10,
+                  "text": "cage"
+                },
+                {
+                  "bar": 12,
+                  "text": "And love is just a"
+                },
+                {
+                  "bar": 13,
+                  "text": "camouflage for"
+                },
+                {
+                  "bar": 14,
+                  "text": "what resembles rage"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "prechorus",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "again"
+                },
+                {
+                  "bar": 6,
+                  "text": "So if you love me, let me"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "chorus",
+            "times": 1,
+            "bars": [
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "Go"
+                },
+                {
+                  "bar": 1,
+                  "text": "And run away before I"
+                },
+                {
+                  "bar": 2,
+                  "text": "Know"
+                },
+                {
+                  "bar": 3,
+                  "text": "My heart is just too dark to"
+                },
+                {
+                  "bar": 4,
+                  "text": "Care."
+                },
+                {
+                  "bar": 5,
+                  "text": "I can’t destroy what isn’t"
+                },
+                {
+                  "bar": 6,
+                  "text": "there"
+                },
+                {
+                  "bar": 7,
+                  "text": "Deliver me into my"
+                },
+                {
+                  "bar": 8,
+                  "text": "Fate"
+                },
+                {
+                  "bar": 9,
+                  "text": "If I’m alone I cannot"
+                },
+                {
+                  "bar": 10,
+                  "text": "hate"
+                },
+                {
+                  "bar": 11,
+                  "text": "I don’t deserve to have"
+                },
+                {
+                  "bar": 12,
+                  "text": "you"
+                },
+                {
+                  "bar": 14,
+                  "text": "My smile was taken long ago"
+                },
+                {
+                  "bar": 15,
+                  "text": "If I can change I hope I never"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "preverse",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "know"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "verse",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "I still press your"
+                },
+                {
+                  "bar": 1,
+                  "text": "letters to my"
+                },
+                {
+                  "bar": 2,
+                  "text": "lips"
+                },
+                {
+                  "bar": 4,
+                  "text": "And cherish them in"
+                },
+                {
+                  "bar": 5,
+                  "text": "parts of me that"
+                },
+                {
+                  "bar": 6,
+                  "text": "savor every kiss"
+                },
+                {
+                  "bar": 8,
+                  "text": "I couldn’t face a"
+                },
+                {
+                  "bar": 9,
+                  "text": "life without your"
+                },
+                {
+                  "bar": 10,
+                  "text": "light"
+                },
+                {
+                  "bar": 12,
+                  "text": "But all of that"
+                },
+                {
+                  "bar": 13,
+                  "text": "was ripped apart"
+                },
+                {
+                  "bar": 14,
+                  "text": "when you refused to fight"
+                },
+                {
+                  "bar": 15,
+                  "text": "So save your breath, I will not"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "chorus",
+            "times": 1,
+            "bars": [
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "hear"
+                },
+                {
+                  "bar": 1,
+                  "text": "I think I made it very"
+                },
+                {
+                  "bar": 2,
+                  "text": "clear"
+                },
+                {
+                  "bar": 3,
+                  "text": "You couldn’t hate enough to"
+                },
+                {
+                  "bar": 4,
+                  "text": "Love"
+                },
+                {
+                  "bar": 5,
+                  "text": "Is that supposed to be"
+                },
+                {
+                  "bar": 6,
+                  "text": "enough?"
+                },
+                {
+                  "bar": 7,
+                  "text": "I only wish you weren’t my"
+                },
+                {
+                  "bar": 8,
+                  "text": "Friend"
+                },
+                {
+                  "bar": 9,
+                  "text": "Then I could hurt you in the"
+                },
+                {
+                  "bar": 10,
+                  "text": "End"
+                },
+                {
+                  "bar": 11,
+                  "text": "I never claimed to be a"
+                },
+                {
+                  "bar": 12,
+                  "text": "Saint"
+                },
+                {
+                  "bar": 15,
+                  "text": "It took the death of hope to let you"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "solo",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "Go"
+                },
+                {
+                  "bar": 7,
+                  "text": "So break yourself against my"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "chorus",
+            "times": 1,
+            "bars": [
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "G"
+              ],
+              [
+                "G"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "Stones"
+                },
+                {
+                  "bar": 1,
+                  "text": "And spit your pity in my"
+                },
+                {
+                  "bar": 2,
+                  "text": "Soul"
+                },
+                {
+                  "bar": 3,
+                  "text": "You never needed any"
+                },
+                {
+                  "bar": 4,
+                  "text": "Help"
+                },
+                {
+                  "bar": 5,
+                  "text": "You sold me out to save your"
+                },
+                {
+                  "bar": 6,
+                  "text": "self"
+                },
+                {
+                  "bar": 7,
+                  "text": "And I won’t listen to your"
+                },
+                {
+                  "bar": 8,
+                  "text": "Shame"
+                },
+                {
+                  "bar": 9,
+                  "text": "You ran away - you’re all the"
+                },
+                {
+                  "bar": 10,
+                  "text": "Same"
+                },
+                {
+                  "bar": 11,
+                  "text": "Angels lie to keep"
+                },
+                {
+                  "bar": 12,
+                  "text": "Control"
+                },
+                {
+                  "bar": 14,
+                  "text": "My love was punished long ago"
+                },
+                {
+                  "bar": 15,
+                  "text": "If you still care, don’t ever let me"
+                }
+              ]
+            ]
+          },
+          {
+            "name": "outro",
+            "times": 1,
+            "bars": [
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ],
+              [
+                "Am"
+              ],
+              [
+                "Am",
+                "Em"
+              ],
+              [
+                "F"
+              ],
+              [
+                "F",
+                "C"
+              ]
+            ],
+            "lyrics": [
+              [
+                {
+                  "bar": 0,
+                  "text": "Know"
+                },
+                {
+                  "bar": 3,
+                  "text": "If you still care don’t ever let me"
+                },
+                {
+                  "bar": 4,
+                  "text": "Know"
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
